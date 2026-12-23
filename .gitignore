@@ -74,6 +74,13 @@ Thumbs.db
 !*.ld
 !*.icf
 !*.uvprojx
+!recreate_project.tcl
+!build.tcl
+!build.sh
+
+!rtl_dir/**
+!const/**
+!ip/**
 
 # 5. Всегда включать сам .gitignore
 !.gitignore
