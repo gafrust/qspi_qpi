@@ -81,6 +81,9 @@ Thumbs.db
 !rtl_dir/**
 !const/**
 !ip/**
+!fpga/vivado/rtl_dir/**
+!fpga/vivado/const/**
+!fpga/vivado/ip/**
 
 # 5. Всегда включать сам .gitignore
 !.gitignore
